@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Surprise for Beatrice</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Playfair+Display:ital,wght@1,500&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="screen0" class="screen">
+        <div class="card">
+            <div class="heart-frame">
+                <img src="https://i.ibb.co/HLfcy2vp/IMG-20260412-134521-544.jpg" alt="Beatrice">
+            </div>
+            <h1>For my Beatrice</h1>
+            <p class="message">I have a little surprise for you...</p>
+            <button onclick="nextScreen(0)">Open it</button>
+        </div>
+    </div>
+
+    <div id="screen1" class="screen hidden" style="display:none;">
+        <div class="card">
+            <h1>Happy Birthday, my beautiful girl!</h1>
+            <p class="message">Every heart you see is a wish for your happiness today and always.</p>
+            <p class="thanks">You are the most special person in my life.</p>
+            <div class="line"></div>
+            <p class="signature">With all my love, Wilmer</p>
+            <button onclick="nextScreen(1)">Continue</button>
+        </div>
+    </div>
+
+    <div id="screen2" class="screen hidden" style="display:none;">
+        <div class="cards-grid">
+            <div class="mini-card">
+                <h3>Our Connection</h3>
+                <p>Distance means nothing when someone means everything to you.</p>
+            </div>
+            <div class="mini-card">
+                <h3>A Blessing</h3>
+                <p>I thank God every day for putting you in my path. You are a blessing.</p>
+            </div>
+            <div class="mini-card">
+                <h3>My Happiness</h3>
+                <p>You are the reason behind my smiles. You make my days better.</p>
+            </div>
+            <div class="mini-card">
+                <h3>The Future</h3>
+                <p>I will always care for you. You are my beautiful life.</p>
+            </div>
+            <button class="long-btn" onclick="nextScreen(2)">One more thing...</button>
+        </div>
+    </div>
+
+    <div id="screen3" class="screen hidden" style="display:none;">
+        <div class="card">
+            <h1>From my heart...</h1>
+            <p class="message">Please forgive me for my mistakes. I promise to work on myself every day to be the man you deserve.</p>
+            <button onclick="nextScreen(3)">Final surprise</button>
+        </div>
+    </div>
+
+    <div id="screen4" class="screen hidden" style="display:none;">
+        <div class="card">
+            <h1 class="final-text">I love you with all my heart</h1>
+            <div class="line"></div>
+            <p class="signature-final">Wilmer</p>
+        </div>
+    </div>
+
+    <audio id="audioSurprise" src="https://file.garden/ae7DuUt1ATNZwL6k/Richard%20Marx%20-%20Right%20Here%20Waiting%20__%20Sub.%20Espa%C3%B1ol(MP3_320K).mp3"></audio>
+    <div id="heart-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
